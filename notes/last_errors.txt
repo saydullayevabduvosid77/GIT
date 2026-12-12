@@ -1,0 +1,3 @@
+2026-11-26 13:56:32 ERROR   user=bora model crashed: out of memory
+2026-11-26 14:33:51 ERROR   user=dmitri request timeout after 30s
+2026-11-26 15:10:10 ERROR   user=ana request timeout after 30s
